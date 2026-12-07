@@ -1,3 +1,4 @@
+
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
@@ -14,8 +15,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
 
       includeAssets: [
-        'favicon.svg',
-        'icons.svg'
+        'favicon.svg'
       ],
 
       workbox: {
@@ -38,11 +38,6 @@ export default defineConfig({
             src: `${base}favicon.svg`,
             sizes: 'any',
             type: 'image/svg+xml'
-          },
-          {
-            src: `${base}pwa-512x512.png`,
-            sizes: '512x512',
-            type: 'image/png'
           }
         ]
       }

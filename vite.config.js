@@ -2,9 +2,11 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const base = '/Taller1React/'
+
 // https://vite.dev/config/
 export default defineConfig({
-  base: 'Taller1React',
+  base,
   plugins: [react(), VitePWA({
      registerType: 'autoUpdate',
       workbox: {
@@ -15,8 +17,8 @@ export default defineConfig({
         name: 'Mi primera PWA',
         short_name: 'MyAppPWA',
         description: 'La mas fantastica app PWA del mundo',
-        scope: '/',
-        start_url: '/',
+        scope: base,
+        start_url: base,
         display: 'standalone',
         theme_color: '#ffffff',
 
